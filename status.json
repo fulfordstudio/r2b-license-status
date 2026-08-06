@@ -1,5 +1,7 @@
 {
-  "generated": "2026-07-16T22:49:52Z",
-  "revoked": [],
-  "sig": "W0Xi7q/ynHN7Mj14rdVj9pUzeeinB7NgUdJUiKQSI7OEPz7yH92fbYOERx5QglrVVSUC5xeU253Q8Vf/Skrg/w=="
+  "generated": "2026-08-06T14:08:52Z",
+  "revoked": [
+    "r2b-0002"
+  ],
+  "sig": "8rlEOZcm9zHFZwkYYZDSRaFF5fYm49GNt72umdoWCeYPpn7suYZuBjZVkmG5dJrvBquq\u002B8OLpwa19HLZWTwGFA=="
 }
