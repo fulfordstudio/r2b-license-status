@@ -1,7 +1,8 @@
 {
-  "generated": "2026-08-06T14:08:52Z",
+  "generated": "2026-08-06T14:30:34Z",
   "revoked": [
-    "r2b-0002"
+    "r2b-0002",
+    "r2b-0001"
   ],
-  "sig": "8rlEOZcm9zHFZwkYYZDSRaFF5fYm49GNt72umdoWCeYPpn7suYZuBjZVkmG5dJrvBquq\u002B8OLpwa19HLZWTwGFA=="
+  "sig": "UNBf7KkCXNLsBB2Tn7PHvE4IcnAfWxebwnPbGGibw8S4d14C20ovwdD3GeFxznPiNxKwEWH4kIWWVeAyVF\u002BTbQ=="
 }
