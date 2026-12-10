@@ -1,12 +1,11 @@
 {
-  "generated": "2026-12-10T03:23:21Z",
+  "generated": "2026-12-10T03:34:12Z",
   "revoked": [
     "r2b-0002",
     "r2b-0001",
     "r2b-0712",
     "r2b-0705",
-    "r2b-0709",
-    "r2b-0704"
+    "r2b-0709"
   ],
-  "sig": "mhbhCBQOQAtDdsI0E0vWO9CZ6qwN6V86qDBY3IXt+5IIIUUPg/48GvK+HYMrXSZz8feB/E94o+VV3FbtFLli3g=="
+  "sig": "01X6gZ/G3wFcByquCcVr5/VZwMTLqSIdcLSwAcsJWYTeGfBrstjGe1VyDQ87Yr9xTl4+Mc6DThldFlSnHMW9Aw=="
 }
