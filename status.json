@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T06:41:19Z",
+  "generated": "2026-12-25T06:41:01Z",
   "revoked": [
     "r2b-0002",
     "r2b-0001",
@@ -16,7 +16,8 @@
     "r2b-0918",
     "r2b-0919",
     "r2b-0920",
-    "r2b-0921"
+    "r2b-0921",
+    "r2b-0922"
   ],
-  "sig": "baMIkzDawYiXTiXSdODjCbdA8tVKnCnK3UZJLUFKS8a5CRqu9nyHXVSlm9g0cYcOqGRm9Mqo9/OFAKIRK4BFyQ=="
+  "sig": "FsNcjMX7Ltet6Pr1dtIXmMmcOcGAz09uQLqu5k7Svz6HonmYzpvvw2OcWbzrFTDcuCNoFPrlbj7mQOTNE1gDKw=="
 }
